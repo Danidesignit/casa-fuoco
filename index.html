@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casa Fuoco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="multimedia/css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header id="nav">
+    <h1 class="nav-logo"><a href="#hero"><img src="multimedia/img/logo-2.webp" alt="Casa Fuoco" class="nav-logo-img"/></a></h1>
+    <nav>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#concepto">El concepto</a></li>
+        <li><a href="#espacio">El espacio</a></li>
+        <li><a href="#menu">El menú</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-overlay"></div>
+      <div class="steam-overlay">
+        <div class="steam-wisp steam-wisp--1"></div>
+        <div class="steam-wisp steam-wisp--2"></div>
+        <div class="steam-wisp steam-wisp--3"></div>
+        <div class="steam-wisp steam-wisp--4"></div>
+        <div class="steam-wisp steam-wisp--5"></div>
+        <div class="steam-wisp steam-wisp--6"></div>
+      </div>
+      <img src="multimedia/img/cafe.webp" class="cafe-bean cafe-bean--1" alt="Grano de café" />
+      <div class="hero-content">
+        <h2 class="visually-hidden">Casa Fuoco</h2>
+        <img src="multimedia/img/logo.webp" alt="Casa Fuoco" class="hero-logo" />
+        <p class="tagline">Fuera de casa.<br>Dentro de un lugar mejor.</p>
+      </div>
+    </section>
+
+    <!-- CONCEPTO -->
+    <section id="concepto">
+      <div class="concepto-text">
+        <span class="caption">El concepto</span>
+        <h2>Un refugio para<br>trabajar mejor</h2>
+        <div class="accent-line"></div>
+        <p>Casa Fuoco es un pequeño café de especialidad italiano pensado para quienes necesitan escapar de la monotonía del hogar.</p>
+        <p>Un espacio cálido, silencioso y bien diseñado donde trabajar, estudiar o simplemente encontrar inspiración.</p>
+        <p>Nuestra filosofía es simple: un buen café, preparado con dedicación, en un ambiente que te hace sentir bien. Sin apuro. Sin ruido. Sin distracciones.</p>
+      </div>
+      <div class="concepto-img">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="multimedia/img/concepto-desktop.webp" />
+          <source media="(min-width: 768px)"  srcset="multimedia/img/concepto-tablet.webp" />
+          <img src="multimedia/img/concepto-mobile.webp" alt="Interior de Casa Fuoco" />
+        </picture>
+      </div>
+      <img src="multimedia/img/cafe.webp" class="cafe-bean cafe-bean--2" alt="Grano de café" />
+    </section>
+
+    <!-- EL ESPACIO -->
+    <section id="espacio">
+      <img src="multimedia/img/cafe.webp" class="cafe-bean cafe-bean--3" alt="Grano de café" />
+      <img src="multimedia/img/cafe.webp" class="cafe-bean cafe-bean--4" alt="Grano de café" />
+      <div class="section-header">
+        <span class="caption">El espacio</span>
+        <h2>Todo lo que necesitás<br>para producir</h2>
+        <div class="accent-line light"></div>
+      </div>
+      <ul class="beneficios">
+        <li class="beneficio-card">
+          <div class="beneficio-icon-wrapper">
+            <img src="multimedia/icons/wifi.svg" class="beneficio-icon" alt="WiFi" />
+          </div>
+          <div>
+            <p class="beneficio-titulo">WiFi de alta velocidad</p>
+            <p class="beneficio-desc">Conexión estable para que tu jornada no se corte.</p>
+          </div>
+        </li>
+        <li class="beneficio-card">
+          <div class="beneficio-icon-wrapper">
+            <img src="multimedia/icons/plug.svg" class="beneficio-icon" alt="Enchufes" />
+          </div>
+          <div>
+            <p class="beneficio-titulo">Enchufes en cada mesa</p>
+            <p class="beneficio-desc">Trabajá sin mirar la batería.</p>
+          </div>
+        </li>
+        <li class="beneficio-card">
+          <div class="beneficio-icon-wrapper">
+            <img src="multimedia/icons/timer.svg" class="beneficio-icon" alt="Tiempo" />
+          </div>
+          <div>
+            <p class="beneficio-titulo">Sin límite de tiempo</p>
+            <p class="beneficio-desc">Pedí tu café y quedate todo el tiempo que necesites.</p>
+          </div>
+        </li>
+        <li class="beneficio-card">
+          <div class="beneficio-icon-wrapper">
+            <img src="multimedia/icons/armchair.svg" class="beneficio-icon" alt="Mesas cómodas" />
+          </div>
+          <div>
+            <p class="beneficio-titulo">Mesas cómodas</p>
+            <p class="beneficio-desc">Diseñadas para trabajar horas sin incomodarte.</p>
+          </div>
+        </li>
+        <li class="beneficio-card">
+          <div class="beneficio-icon-wrapper">
+            <img src="multimedia/icons/music.svg" class="beneficio-icon" alt="Música" />
+          </div>
+          <div>
+            <p class="beneficio-titulo">Ambiente silencioso</p>
+            <p class="beneficio-desc">Música lo-fi suave, nada que te distraiga.</p>
+          </div>
+        </li>
+      </ul>
+      <div class="galeria">
+
+        <!-- Crossfade: todos los dispositivos -->
+        <div class="galeria-crossfade">
+          <div class="galeria-slot galeria-slot--main">
+            <picture>
+              <source media="(min-width: 1024px)" srcset="multimedia/img/gallery-1-desktop.webp" />
+              <source media="(min-width: 768px)"  srcset="multimedia/img/gallery-1-tablet.webp" />
+              <img src="multimedia/img/gallery-1-mobile.webp" alt="Rincón Casa Fuoco" class="fade-img fade-img--active" />
+            </picture>
+            <picture>
+              <source media="(min-width: 1024px)" srcset="multimedia/img/gallery-3-desktop.webp" />
+              <source media="(min-width: 768px)"  srcset="multimedia/img/gallery-3-tablet.webp" />
+              <img src="multimedia/img/gallery-3-mobile.webp" alt="Mesa de trabajo" class="fade-img" />
+            </picture>
+          </div>
+          <div class="galeria-col">
+            <div class="galeria-slot">
+              <picture>
+                <source media="(min-width: 1024px)" srcset="multimedia/img/gallery-2-desktop.webp" />
+                <source media="(min-width: 768px)"  srcset="multimedia/img/gallery-2-tablet.webp" />
+                <img src="multimedia/img/gallery-2-mobile.webp" alt="Interior Casa Fuoco" class="fade-img fade-img--active" />
+              </picture>
+              <picture>
+                <source media="(min-width: 1024px)" srcset="multimedia/img/gallery-4-desktop.webp" />
+                <source media="(min-width: 768px)"  srcset="multimedia/img/gallery-4-tablet.webp" />
+                <img src="multimedia/img/gallery-4-mobile.webp" alt="Preparación de café" class="fade-img" />
+              </picture>
+            </div>
+            <div class="galeria-slot">
+              <picture>
+                <source media="(min-width: 1024px)" srcset="multimedia/img/gallery-5-desktop.webp" />
+                <source media="(min-width: 768px)"  srcset="multimedia/img/gallery-5-tablet.webp" />
+                <img src="multimedia/img/gallery-5-mobile.webp" alt="Cartel Work Hard" class="fade-img fade-img--active" />
+              </picture>
+              <picture>
+                <source media="(min-width: 1024px)" srcset="multimedia/img/gallery-6-desktop.webp" />
+                <source media="(min-width: 768px)"  srcset="multimedia/img/gallery-6-tablet.webp" />
+                <img src="multimedia/img/gallery-6-mobile.webp" alt="Caja Casa Fuoco" class="fade-img" />
+              </picture>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MENÚ -->
+
+<section id="menu">
+  <img src="multimedia/img/cafe.webp" class="cafe-bean cafe-bean--5" alt="Grano de café" />
+  <div class="section-header">
+    <span class="caption">El menú</span>
+    <h2>Preparado con dedicación</h2>
+    <div class="accent-line"></div>
+    <p class="section-bajada">Cada preparación es artesanal y hecha al momento. Consumí en el lugar o pedí para llevar.</p>
+  </div>
+  <div class="menu-carousel-wrapper">
+    <div class="menu-cards">
+      <article class="menu-card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="multimedia/img/item-1-desktop.webp" />
+          <source media="(min-width: 768px)"  srcset="multimedia/img/item-1-tablet.webp" />
+          <img src="multimedia/img/item-1-mobile.webp" alt="Espresso" />
+        </picture>
+        <div class="menu-card-info">
+          <h3 class="menu-nombre">Espresso</h3>
+          <p class="menu-desc">Intenso, puro, clásico italiano.</p>
+        </div>
+      </article>
+      <article class="menu-card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="multimedia/img/item-2-desktop.webp" />
+          <source media="(min-width: 768px)"  srcset="multimedia/img/item-2-tablet.webp" />
+          <img src="multimedia/img/item-2-mobile.webp" alt="Cappuccino" />
+        </picture>
+        <div class="menu-card-info">
+          <h3 class="menu-nombre">Cappuccino</h3>
+          <p class="menu-desc">Espuma cremosa, equilibrio perfecto.</p>
+        </div>
+      </article>
+      <article class="menu-card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="multimedia/img/item-3-desktop.webp" />
+          <source media="(min-width: 768px)"  srcset="multimedia/img/item-3-tablet.webp" />
+          <img src="multimedia/img/item-3-mobile.webp" alt="Cortado" />
+        </picture>
+        <div class="menu-card-info">
+          <h3 class="menu-nombre">Cortado</h3>
+          <p class="menu-desc">Espresso suavizado con un toque de leche cremosa.</p>
+        </div>
+      </article>
+      <article class="menu-card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="multimedia/img/item-4-desktop.webp" />
+          <source media="(min-width: 768px)"  srcset="multimedia/img/item-4-tablet.webp" />
+          <img src="multimedia/img/item-4-mobile.webp" alt="Affogato" />
+        </picture>
+        <div class="menu-card-info">
+          <h3 class="menu-nombre">Affogato</h3>
+          <p class="menu-desc">Bola de helado de vainilla ahogada en espresso.</p>
+        </div>
+      </article>
+      <article class="menu-card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="multimedia/img/item-5-desktop.webp" />
+          <source media="(min-width: 768px)"  srcset="multimedia/img/item-5-tablet.webp" />
+          <img src="multimedia/img/item-5-mobile.webp" alt="Budín de naranja" />
+        </picture>
+        <div class="menu-card-info">
+          <h3 class="menu-nombre">Budín de naranja</h3>
+          <p class="menu-desc">Húmedo, especiado y con un toque cítrico.</p>
+        </div>
+      </article>
+      <article class="menu-card">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="multimedia/img/item-6-desktop.webp" />
+          <source media="(min-width: 768px)"  srcset="multimedia/img/item-6-tablet.webp" />
+          <img src="multimedia/img/item-6-mobile.webp" alt="Tostado J&amp;Q" />
+        </picture>
+        <div class="menu-card-info">
+          <h3 class="menu-nombre">Tostado J&amp;Q</h3>
+          <p class="menu-desc">De pan artesanal con jamón y queso brie fundido.</p>
+        </div>
+      </article>
+    </div>
+    <div class="menu-nav">
+      <button class="menu-arrow menu-arrow--prev" aria-label="Anterior">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="menu-arrow menu-arrow--next" aria-label="Siguiente">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+    <!-- UBICACIÓN -->
+    <section id="ubicacion">
+      <img src="multimedia/img/cafe.webp" class="cafe-bean cafe-bean--6" alt="Grano de café" />
+      <div class="section-header">
+        <span class="caption">Ubicación y horarios</span>
+        <h2>Vení a conocernos</h2>
+        <div class="accent-line light"></div>
+      </div>
+      <div class="ubicacion-contenido">
+      <div class="ubicacion-mapa">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.5372083713255!2d-58.454327799999994!3d-34.5652712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb5d1a114d089%3A0x2c157a8bed0faeab!2sAv.%20Cabildo%201782%2C%20C1426ABR%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1775654488708!5m2!1ses!2sar" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <ul class="ubicacion-info">
+        <li>
+          <div class="info-icon">
+            <img src="multimedia/icons/map-pin.svg" class="info-icon-img" alt="Ubicación" />
+          </div>
+          <div>
+            <p>Av. Cabildo 1782, Belgrano</p>
+            <p>Ciudad Autónoma de Buenos Aires</p>
+          </div>
+        </li>
+        <li>
+          <div class="info-icon">
+            <img src="multimedia/icons/calendar.svg" class="info-icon-img" alt="Horarios" />
+          </div>
+          <div>
+            <p>Lunes a Viernes: 8:00 – 20:00</p>
+            <p>Sábados: 9:00 – 18:00</p>
+            <p>Domingos: cerrado</p>
+          </div>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="ubicacion-link">
+            <div class="info-icon">
+              <img src="multimedia/icons/instagram-1.svg" class="info-icon-img" alt="Instagram" />
+            </div>
+            <div>
+              <p class="info-titulo">Instagram</p>
+              <p>@casafuoco.cafe</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:hola@casafuoco.ar" class="ubicacion-link">
+            <div class="info-icon">
+              <img src="multimedia/icons/mail.svg" class="info-icon-img" alt="Correo electrónico" />
+            </div>
+            <div>
+              <p class="info-titulo">Contacto</p>
+              <p>hola@casafuoco.ar</p>
+            </div>
+          </a>
+        </li>
+      </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <img src="multimedia/img/cafe.webp" class="cafe-bean cafe-bean--7" alt="Grano de café" />
+    <p class="footer-logo">Casa Fuoco</p>
+    <p class="footer-tagline">Fuera de casa. Dentro de un lugar mejor.</p>
+    <p class="footer-copy">© 2026 Casa Fuoco. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- MÚSICA -->
+  <button type="button" id="music-btn" aria-label="Reproducir música">♪</button>
+  <audio id="bg-music" loop>
+    <source src="multimedia/audio/lofi.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="multimedia/js/script.js"></script>
+</body>
+</html>
